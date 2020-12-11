@@ -12,3 +12,5 @@
 * superimposed_percentiles
 
 # Planned Visualization Types
+* map?
+* nodelink?
